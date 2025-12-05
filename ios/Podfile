@@ -16,7 +16,9 @@ end
 
 target 'RideLynk_Updated' do
   config = use_native_modules!
-
+pod 'GoogleMaps', '7.3.0'
+  pod 'Google-Maps-iOS-Utils', '4.2.2'
+  pod 'react-native-maps', :path => '../node_modules/react-native-maps'
   use_react_native!(
     :path => config[:reactNativePath],
     # An absolute path to your application root.
